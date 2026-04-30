@@ -1,8 +1,3 @@
-"""
-FLAC 앨범 정리 도구 - 토스 디자인 시스템 기반 GUI
-의존성: pip install mutagen syncedlyrics pillow
-"""
-
 import os
 import re
 import sys
